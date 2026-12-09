@@ -96,7 +96,8 @@ html, body{
 }
 
 .side-bar-items3 .footer-list a{
-    color: #fff;
+    /* color: #fff; */
+    color:#bfbebe;
     text-decoration: none;
     font-size: 13px;
     text-transform: capitalize;
@@ -233,5 +234,5 @@ html, body{
     border-radius: 2rem;
     margin-top: -18px;
     font-weight: 700;
-    font-size: 0.9rem;
+    font-size: 0.8rem;
 }
