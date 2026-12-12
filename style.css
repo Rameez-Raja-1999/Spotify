@@ -103,6 +103,10 @@ html, body{
     text-transform: capitalize;
 }
 
+.side-bar-items3 .footer-list a:hover{
+      color: #fff;
+}
+
 .side-bar-items3 .internet-logo{
    margin-top: 1.4rem;
 }
